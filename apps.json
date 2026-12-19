@@ -1,0 +1,34 @@
+{
+  "name": "HomeDeck",
+  "identifier": "app.homedeck.source",
+  "sourceURL": "https://raw.githubusercontent.com/trendsue/homedeck-app/main/apps.json",
+  "apps": [
+    {
+      "name": "HomeDeck",
+      "bundleIdentifier": "app.homedeck.HomeDeck",
+      "developerName": "HomeDeck",
+      "subtitle": "조명 · 수유 · 유축",
+      "localizedDescription": "조명 제어와 수유·유축 기록을 한 화면에서.",
+      "iconURL": "https://raw.githubusercontent.com/trendsue/homedeck-app/main/icon.png",
+      "tintColor": "F5B800",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.11.2",
+          "buildVersion": "19",
+          "date": "2026-12-19",
+          "localizedDescription": "버전 0.11.2",
+          "downloadURL": "https://raw.githubusercontent.com/trendsue/homedeck-app/main/HomeDeck-0.11.2-19.ipa",
+          "size": 72240245,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.11.2",
+      "versionDate": "2026-12-19",
+      "versionDescription": "버전 0.11.2",
+      "downloadURL": "https://raw.githubusercontent.com/trendsue/homedeck-app/main/HomeDeck-0.11.2-19.ipa",
+      "size": 72240245
+    }
+  ],
+  "news": []
+}
